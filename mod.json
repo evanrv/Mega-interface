@@ -1,0 +1,17 @@
+{
+  "geode": ">=6.0.0",
+  "gd": {
+    "version": "2.2091"
+  },
+  "id": "mega.interface",
+  "name": "Mega Interface",
+  "version": "0.1.0",
+  "developer": "Mega Interface",
+  "description": "Ajoute un bouton Mega Interface au menu Pause. Prototype initial.",
+  "tags": [
+    "gameplay",
+    "interface",
+    "utility"
+  ],
+  "dependencies": {}
+}
